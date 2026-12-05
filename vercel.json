@@ -1,0 +1,19 @@
+{
+  "redirects": [
+    {
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "taharesidencecalavi.vercel.app" }],
+      "destination": "https://www.taharesidencebenin.com/:path",
+      "permanent": true
+    },
+    {
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "taharesidencebenin.com" }],
+      "destination": "https://www.taharesidencebenin.com/:path",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    { "source": "/((?!assets/|.*\\..*).*)", "destination": "/index.html" }
+  ]
+}
